@@ -1,0 +1,8 @@
+{
+  "name": "RAHATS STUDIO",
+  "description": "Creative Digital Experiences. A creative web development and UI/UX design studio crafting modern websites, web applications, and digital solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
